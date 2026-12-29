@@ -1,9 +1,10 @@
 # ASKAIA PDF Studio
 
-Offline-PDF-Editor für Baupläne – eine einzige HTML-Datei, die in Edge oder Firefox läuft.
+PDFs bearbeiten und Pläne messen. Gratis für Windows, ohne Konto und ohne Werbung.
 
-Dieses Repository enthält **nur die Veröffentlichungen** (Releases) für die automatische Aktualisierung,
-keinen Quellcode. Jede Veröffentlichung besteht aus drei Dateien:
+**Herunterladen und Anleitung: https://askaia.ch/pdf-studio**
+
+Hier liegen nur die Dateien für die Updates, kein Quellcode. Zum Einrichten nimmst du die ZIP-Datei von askaia.ch.
 
 | Datei | Zweck |
 |---|---|
@@ -12,10 +13,10 @@ keinen Quellcode. Jede Veröffentlichung besteht aus drei Dateien:
 | `latest.json` | Version, Prüfsummen (SHA-256) und Signaturen |
 
 Ein eingerichteter PC übernimmt eine neue Version nur, wenn Grösse, Prüfsumme und Signatur stimmen.
-Das Programm selbst greift nicht aufs Internet zu; nur der Aktualisierer lädt von hier.
+Das Programm selbst geht nie ins Internet. Nur der Aktualisierer lädt von hier, und du kannst ihn ausschalten.
 
 ---
 
-Offline PDF editor for construction plans – a single HTML file that runs in Edge or Firefox.
-This repository holds **release files only** for automatic updates, no source code.
-Each release contains the program, the updater and a signed `latest.json`.
+Edit PDFs and measure construction drawings. Free for Windows, no account, no ads.
+Download: https://askaia.ch/pdf-studio (in German; the program itself is available in German and English).
+This repository holds release files only for automatic updates, no source code.
