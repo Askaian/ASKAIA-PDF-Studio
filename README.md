@@ -4,7 +4,7 @@ PDFs bearbeiten und Pläne messen. Gratis für Windows, ohne Konto und ohne Werb
 
 **Herunterladen und Anleitung: https://askaia.ch/pdf-studio**
 
-Hier liegen nur die Dateien für die Updates, kein Quellcode. Zum Einrichten nimmst du die ZIP-Datei von askaia.ch.
+Hier liegen nur die Dateien für die Updates, kein Quellcode. Das Programm selbst lädst du von askaia.ch.
 
 | Datei | Zweck |
 |---|---|
@@ -13,7 +13,7 @@ Hier liegen nur die Dateien für die Updates, kein Quellcode. Zum Einrichten nim
 | `latest.json` | Version, Prüfsummen (SHA-256) und Signaturen |
 
 Ein eingerichteter PC übernimmt eine neue Version nur, wenn Grösse, Prüfsumme und Signatur stimmen.
-Das Programm selbst geht nie ins Internet. Nur der Aktualisierer lädt von hier, und du kannst ihn ausschalten.
+Online sucht PDF Studio nur hier nach neuen Versionen. Du kannst die Suche ausschalten.
 
 ---
 
